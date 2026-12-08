@@ -1,1 +1,1 @@
-# bademgozGitHubTest
+# bademgozGitHubTest deneme yapacam ama olmadı
